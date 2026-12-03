@@ -1,5 +1,7 @@
 # UFOHub Core container
 
+[![Image build](https://github.com/arqop/docker-ufohub/actions/workflows/publish.yml/badge.svg)](https://github.com/arqop/docker-ufohub/actions/workflows/publish.yml)
+
 This image builds UFOHub Core from the pinned `arqop/UFOHub-Coin` source commit `42200add877fc78db54bb0908d10366e960553b1` and packages `ufohubd` and `ufohub-cli` with their runtime libraries.
 
 - Upstream: https://github.com/MyGCoin/UFOHub-Coin

@@ -1,6 +1,8 @@
 name: ufohub
 services:
   ufohub:
+    networks:
+      - ufohub_rpc_backend
     image: ghcr.io/arqop/ufohub:25.12.1
     platform: linux/amd64
     restart: unless-stopped
@@ -17,3 +19,11 @@ services:
       start_period: 2m
     logging:
       driver: local
+
+networks:
+  ufohub_rpc_backend:
+    driver: bridge
+    enable_ipv6: true
+    ipam:
+      config:
+        - subnet: "10.240.9.0/24"
