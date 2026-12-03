@@ -3,7 +3,7 @@ services:
   ufohub:
     networks:
       - ufohub_rpc_backend
-    image: ghcr.io/arqop/ufohub:25.12.1-arqop1
+    image: ghcr.io/arqop/ufohub:v25.12.1-arqop1
     platform: linux/amd64
     restart: unless-stopped
     stop_grace_period: 2m

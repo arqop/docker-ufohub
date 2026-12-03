@@ -23,5 +23,5 @@ jobs:
           context: .
           push: true
           platforms: linux/amd64
-          tags: ghcr.io/arqop/ufohub:${{ github.ref_name }}
+          tags: 
 ghcr.io/arqop/ufohub:latest
